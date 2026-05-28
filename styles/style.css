@@ -1,0 +1,131 @@
+body {
+    background-color: #0E1117;
+}
+
+.main {
+    background-color: #0E1117;
+}
+
+.block-container {
+    padding-top: 2rem;
+}
+
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg,#1f1f1f,#161616);
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.4);
+}
+
+h1,h2,h3,h4 {
+    color: white;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #151515;
+}
+
+.stDataFrame {
+    border-radius: 15px;
+}
+
+div[data-testid="stPlotlyChart"] {
+    background-color: #1B1B1B;
+    padding: 10px;
+    border-radius: 20px;
+}
+.stButton>button {
+    background: linear-gradient(90deg,#ff4b4b,#ff884b);
+    color: white;
+    border-radius: 12px;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+}
+.stButton>button {
+    background: linear-gradient(90deg,#ff4b4b,#ff884b);
+    color: white;
+    border-radius: 12px;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+}
+
+.stButton>button:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid #333;
+}
+
+.css-1d391kg {
+    background-color: #111;
+}
+
+.stAlert {
+    border-radius: 15px;
+}
+section[data-testid="stSidebar"] div.stButton > button {
+
+    background: linear-gradient(
+        90deg,
+        #1e293b,
+        #334155
+    );
+
+    border-radius: 14px;
+
+    height: 50px;
+
+    color: white;
+
+    border: 1px solid #475569;
+
+    font-size: 16px;
+
+    margin-bottom: 10px;
+}
+
+section[data-testid="stSidebar"] div.stButton > button:hover {
+
+    background: linear-gradient(
+        90deg,
+        #ff512f,
+        #dd2476
+    );
+
+    transition: 0.3s;
+}
+
+.kpi-card {
+
+    background: linear-gradient(
+        145deg,
+        #111827,
+        #1e293b
+    );
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    border: 1px solid #334155;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.live-box {
+
+    background: #0f172a;
+
+    padding: 18px;
+
+    border-radius: 16px;
+
+    border-left: 5px solid #22c55e;
+
+    margin-bottom: 15px;
+}
