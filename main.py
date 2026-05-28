@@ -747,8 +747,7 @@ elif page == "Фінанси":
 
     y.metric(
         "Витрати",
-        f"{total_expenses} грн"
-    )
+        f"{total_expenses} грн")
 
     z.metric(
         "Чистий прибуток",
