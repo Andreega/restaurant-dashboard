@@ -78,8 +78,9 @@ with tab1:
         name="🔮 Прогноз", line=dict(color="#ff6b6b", width=2, dash="dot"),
         fill="tozeroy", fillcolor="rgba(255,107,107,0.08)"
     ))
-    fig_rev.add_vline(x=sales["date"].max(), line_dash="dash", line_color="#555",
+    fig_rev.add_vline(x=str(sales["date"].max()), line_dash="dash", line_color="#555",
                       annotation_text="Сьогодні", annotation_font_color="#888")
+
     fig_rev.update_layout(
         title="Прогноз доходу",
         paper_bgcolor="#1B1B1B", plot_bgcolor="#1B1B1B",
